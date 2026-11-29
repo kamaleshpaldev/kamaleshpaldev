@@ -4,7 +4,7 @@
 
 First-year Computer Science Engineering student at Chandigarh Group of Colleges (CGC), Punjab, India. Focused on building strong problem-solving depth through Data Structures & Algorithms in C++, working in Linux, and shipping practical software projects.
 
-[LinkedIn](https://www.linkedin.com/in/kamaleshpal-cse/) · [Email](mailto:kamalesh.pal.dev@gmail.com) · [Portfolio](https://kamaleshpaldev.github.io/)
+[LinkedIn](https://www.linkedin.com/in/kamaleshpal-cse/) · [Email](mailto:kamalesh.pal.dev@gmail.com) · [Portfolio](https://kamaleshpaldev.github.io/) · [LeetCode](https://leetcode.com/u/kamaleshpaldev/)
 
 ---
 
@@ -79,6 +79,7 @@ Most of my ongoing code and notes are in **[dsa-cpp](https://github.com/kamalesh
 
 - **LinkedIn:** [linkedin.com/in/kamaleshpal-cse](https://www.linkedin.com/in/kamaleshpal-cse/)
 - **GitHub:** [github.com/kamaleshpaldev](https://github.com/kamaleshpaldev)
+- **LeetCode:** [https://leetcode.com/u/kamaleshpaldev/](https://leetcode.com/u/kamaleshpaldev/)
 - **Email:** [kamalesh.pal.dev@gmail.com](mailto:kamalesh.pal.dev@gmail.com)
 - **Portfolio:** [https://kamaleshpaldev.github.io/](https://kamaleshpaldev.github.io/)
 
