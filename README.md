@@ -80,5 +80,5 @@ Most of my ongoing code and notes are in **[dsa-cpp](https://github.com/kamalesh
 - **LinkedIn:** [linkedin.com/in/kamaleshpal-cse](https://www.linkedin.com/in/kamaleshpal-cse/)
 - **GitHub:** [github.com/kamaleshpaldev](https://github.com/kamaleshpaldev)
 - **Email:** [kamalesh.pal.dev@gmail.com](mailto:kamalesh.pal.dev@gmail.com)
-- **Portfolio:** Coming soon *(placeholder until GitHub Pages site is published)*
+- **Portfolio:** [https://kamaleshpaldev.github.io/](https://kamaleshpaldev.github.io/)
 
