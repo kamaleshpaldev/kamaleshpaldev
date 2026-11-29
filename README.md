@@ -4,7 +4,7 @@
 
 First-year Computer Science Engineering student at Chandigarh Group of Colleges (CGC), Punjab, India. Focused on building strong problem-solving depth through Data Structures & Algorithms in C++, working in Linux, and shipping practical software projects.
 
-[LinkedIn](https://www.linkedin.com/in/kamaleshpal-cse/) · [Email](mailto:kamalesh.pal.dev@gmail.com) · Portfolio *(coming soon)*
+[LinkedIn](https://www.linkedin.com/in/kamaleshpal-cse/) · [Email](mailto:kamalesh.pal.dev@gmail.com) · [Portfolio](https://kamaleshpaldev.github.io/)
 
 ---
 
